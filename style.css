@@ -125,3 +125,11 @@ footer .logo{color:#fff;font-size:26px}
   .barra .btn{flex:1;justify-content:center;padding:13px 10px}
   .barra .btn-tel{color:var(--terra)}
 }
+
+/* riquadro noleggio auto Mancini Rent */
+.auto{margin-top:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--pietra);border-left:4px solid var(--terra);border-radius:4px;padding:28px 30px}
+.auto h3{font-size:28px}
+.auto p{color:#3d342e;max-width:56ch}
+.auto .btn-tel{color:var(--terra)}
+.auto .btn-tel:hover{background:var(--calce)}
+@media (max-width:900px){.auto{padding:24px 20px}.auto .btns{width:100%;flex-direction:column}.auto .btn{justify-content:center;white-space:nowrap}}
